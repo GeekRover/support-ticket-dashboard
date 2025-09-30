@@ -1,0 +1,137 @@
+[
+  {
+    "id": "#1001",
+    "title": "Login issue",
+    "description": "User is unable to log in after resetting the password.",
+    "customer": "John Doe",
+    "priority": "HIGH PRIORITY",
+    "status": "Open",
+    "createdAt": "09/25/2025"
+  },
+  {
+    "id": "#1002",
+    "title": "Page not loading",
+    "description": "The homepage fails to load on mobile devices.",
+    "customer": "Jane Smith",
+    "priority": "MEDIUM PRIORITY",
+    "status": "In-Progress",
+    "createdAt": "09/24/2025"
+  },
+  {
+    "id": "#1003",
+    "title": "Payment gateway error",
+    "description": "Payment fails when trying to check out on the website.",
+    "customer": "Sarah Lee",
+    "priority": "CRITICAL PRIORITY",
+    "status": "Open",
+    "createdAt": "09/23/2025"
+  },
+  {
+    "id": "#1004",
+    "title": "Error message in settings",
+    "description": "There is an unexpected error message when accessing settings.",
+    "customer": "Carlos Vega",
+    "priority": "LOW PRIORITY",
+    "status": "In-Progress",
+    "createdAt": "09/22/2025"
+  },
+  {
+    "id": "#1005",
+    "title": "Broken link on about page",
+    "description": "A broken link on the 'About Us' page redirects to a 404 error.",
+    "customer": "Emily Davis",
+    "priority": "MEDIUM PRIORITY",
+    "status": "Open",
+    "createdAt": "09/20/2025"
+  },
+  {
+    "id": "#1006",
+    "title": "Feature request - Dark Mode",
+    "description": "Customer is requesting a dark mode option for the app.",
+    "customer": "Alex Reed",
+    "priority": "LOW PRIORITY",
+    "status": "Open",
+    "createdAt": "09/19/2025"
+  },
+  {
+    "id": "#1007",
+    "title": "Slow loading times",
+    "description": "The website is loading slowly on desktop devices.",
+    "customer": "Rachel Green",
+    "priority": "MEDIUM PRIORITY",
+    "status": "In-Progress",
+    "createdAt": "09/18/2025"
+  },
+  {
+    "id": "#1008",
+    "title": "Access denied error",
+    "description": "User gets an access denied error when trying to open the dashboard.",
+    "customer": "George Williams",
+    "priority": "HIGH PRIORITY",
+    "status": "Open",
+    "createdAt": "09/17/2025"
+  },
+  {
+    "id": "#1009",
+    "title": "Password reset not working",
+    "description": "User cannot reset their password via the 'Forgot Password' link.",
+    "customer": "Olivia Harris",
+    "priority": "CRITICAL PRIORITY",
+    "status": "In-Progress",
+    "createdAt": "09/16/2025"
+  },
+  {
+    "id": "#1010",
+    "title": "Mobile app crash",
+    "description": "The mobile app crashes when trying to open the notifications section.",
+    "customer": "Michael Johnson",
+    "priority": "HIGH PRIORITY",
+    "status": "Open",
+    "createdAt": "09/15/2025"
+  },
+  {
+    "id": "#1011",
+    "title": "UI glitch on checkout page",
+    "description": "There is a UI glitch on the checkout page, causing text to overlap.",
+    "customer": "Sophia Thomas",
+    "priority": "MEDIUM PRIORITY",
+    "status": "In-Progress",
+    "createdAt": "09/14/2025"
+  },
+  {
+    "id": "#1012",
+    "title": "Unable to update profile picture",
+    "description": "The profile picture cannot be updated through the user profile section.",
+    "customer": "Ethan White",
+    "priority": "LOW PRIORITY",
+    "status": "Open",
+    "createdAt": "09/13/2025"
+  },
+  {
+    "id": "#1013",
+    "title": "Server downtime",
+    "description": "The server went down for 30 minutes affecting multiple users.",
+    "customer": "Mia Adams",
+    "priority": "CRITICAL PRIORITY",
+    "status": "Open",
+    "createdAt": "09/12/2025"
+  },
+  {
+    "id": "#1014",
+    "title": "Feedback on new UI design",
+    "description": "Customer gave feedback about the new UI design, suggesting some improvements.",
+    "customer": "Liam Brown",
+    "priority": "LOW PRIORITY",
+    "status": "In-Progress",
+    "createdAt": "09/11/2025"
+  },
+  {
+    "id": "#1015",
+    "title": "Broken search function",
+    "description": "The search function on the website is not returning relevant results.",
+    "customer": "Ava Wilson",
+    "priority": "HIGH PRIORITY",
+    "status": "Open",
+    "createdAt": "09/10/2025"
+  }
+]
