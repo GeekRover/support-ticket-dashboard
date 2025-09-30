@@ -1,6 +1,40 @@
-1. JSX is javascript XML, it makes writing component in react easier and makes the code more readable.
-2. State: state is changeable it can update and rerender the ui. it is managed inside a react component.
-Props: props are read only it is passed from parent to child.
-3. useState is a react hook. it helps us add a state to a functional component it has a state variable and a function to update the state variable.
-4. We can share state between component by lifting up the state to common a parent component.
-5. Event handling in react is done using onCLick with functions. 
+# 📌 Support Ticket Dashboard
+
+A simple **React-based dashboard** to manage and track support tickets.  
+Users can view, add, and resolve tasks with real-time updates and toast notifications.  
+
+---
+
+## 🚀 Features
+
+- 📋 **Ticket Management** – Add new tickets, mark as in-progress, and resolve tasks.  
+- ✅ **Toast Notifications** – Get instant feedback when tasks are updated.  
+- 🔍 **Status Tracking** – Track in-progress and resolved ticket counts dynamically.  
+- 🎨 **Responsive UI** – Clean and simple design for better usability.  
+
+---
+
+## 🛠️ Tech Stack
+
+- ⚛️ React 18+ (with hooks like `useState`, `use`)  
+- 🎉 React Toastify for notifications  
+- ⚡ Vite as build tool  
+- 📂 Local JSON for sample ticket data  
+
+---
+
+## 📂 Project Structure
+
+```bash
+├── public/
+│   └── data/
+│       └── tickets.json    # Sample ticket data
+├── src/
+│   ├── components/         # React components
+│   ├── App.jsx             # Main app component
+│   ├── index.css           # Styles
+│   └── main.jsx            # Entry point
+└── README.md
+
+
+
